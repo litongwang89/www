@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 客户即时管家",
+  "description": "一个基于 React 和 Tailwind CSS 的现代化客户管理 Dashboard，支持实时搜索、客户录入及数据持久化演示。",
+  "requestFramePermissions": []
+}
